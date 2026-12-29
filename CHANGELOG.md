@@ -1,5 +1,11 @@
 # Changelog
 
+
+## Unreleased
+
+- Updated the packages that read the x.com page, which clears one high and four medium
+  security advisories (`domutils`, `css-what`). Posting IDs are still generated.
+
 ## 1.4.4
 
 - Posting responses without an ID now report that creation was not confirmed,
