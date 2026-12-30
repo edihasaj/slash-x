@@ -8,6 +8,14 @@
   Edi's local X/Twitter CLI — post, read, search, follow, list, and publish long-form Articles. The command name is <code>slash</code>.
 </p>
 
+## Set up with your AI agent
+
+Point your AI agent at [agent-ready.md](https://raw.githubusercontent.com/edihasaj/slash-x/main/agent-ready.md):
+
+```text
+Set me up on slash-x: https://raw.githubusercontent.com/edihasaj/slash-x/main/agent-ready.md
+```
+
 ## Install
 
 ### Homebrew (recommended)
